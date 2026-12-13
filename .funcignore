@@ -1,0 +1,10 @@
+.git*
+.venv/
+.pytest_cache/
+__pycache__/
+tests/
+infra/
+README.md
+local.settings.json
+local.settings.json.example
+requirements-dev.txt

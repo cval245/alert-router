@@ -1,0 +1,4 @@
+region          = "us-east-1"
+router_hostname = "func-alert-router-abc123.azurewebsites.net" # terraform -chdir=../azure output -raw router_hostname
+ingest_token    = "..."                                        # terraform -chdir=../azure output -raw ingest_token
+deadman_emails  = ["oncall@example.com"]

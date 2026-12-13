@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "ALERTS_STORAGE": "UseDevelopmentStorage=true",
+    "PUBLIC_URL": "http://localhost:7071",
+    "INGEST_TOKEN": "dev-token",
+    "SIGNING_SECRET": "dev-signing-secret",
+    "VIEW_TOKEN": "dev-view",
+    "TEAMS_WEBHOOK_URL": "",
+    "NTFY_TOPIC": "",
+    "EMAIL_CONNECTION_STRING": "",
+    "EMAIL_FROM": "",
+    "EMAIL_TO": ""
+  }
+}
