@@ -161,3 +161,7 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements-dev.txt
 | `router/store.py` | Table Storage state and history |
 | `router/handlers.py` | HTTP endpoints, status page, health |
 | `infra/azure`, `infra/aws` | Terraform for each cloud |
+
+## License
+
+[MIT](LICENSE)
